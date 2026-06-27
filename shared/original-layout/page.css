@@ -1,0 +1,165 @@
+@page { size: 432pt 720pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body, h1, h2, h3, h4, p, ul, ol { margin: 0; padding: 0; }
+body {
+  background: white; color: #151515;
+  font: 11pt/15.5pt Heros, Han, sans-serif;
+}
+.leaf {
+  --outer: 36pt; --icon-gutter: 30pt;
+  position: relative; width: 432pt; height: 720pt;
+  overflow: hidden; break-after: page; background: white;
+}
+.leaf:last-child { break-after: auto; }
+.running {
+  position: absolute; top: 32pt; left: var(--outer); right: var(--outer);
+  height: 19pt; border-bottom: .7pt solid;
+  display: flex; align-items: baseline; justify-content: space-between;
+  font-size: 10pt; line-height: 14pt;
+}
+.folio { font-weight: 700; }
+.page-body {
+  position: absolute; top: 74pt; left: var(--outer);
+  right: calc(var(--outer) + var(--icon-gutter));
+}
+.verso .page-body { left: calc(var(--outer) + var(--icon-gutter)); right: var(--outer); }
+h1, h2, h3, h4, .opening-title, .opening-roman { font-family: Adventor, Han, sans-serif; }
+h1, h2, h4 { font-weight: 400; }
+.topic { font-size: 14pt; line-height: 19pt; font-weight: 700; }
+.section-title { font-size: 17pt; line-height: 23pt; }
+.minor-title { font-size: 13.5pt; line-height: 19pt; }
+.band {
+  height: 27pt; padding: 0 7pt; background: #666;
+  color: white; font-size: 19pt; line-height: 27pt;
+}
+.band.vocabulary { background: #747474; }
+small { font: 700 9.5pt/1 Heros, Han, sans-serif; white-space: nowrap; }
+bdi.roman, .tr-cell { font-family: Heros, Han, sans-serif; font-weight: 700; }
+.persian, .fa-cell, .fa .speech, .opening-fa { font-family: Lateef, serif; }
+.persian { font-size: 1.52em; line-height: 0; }
+u { text-underline-offset: 1.2pt; text-decoration-thickness: .7pt; }
+.icon { display: block; position: absolute; width: 27pt; height: 27pt; }
+.recto .icon { left: calc(100% + 4pt); }
+.verso .icon { right: calc(100% + 4pt); }
+.icon.alphabet { height: 30pt; margin-top: -2pt; }
+.icon.headphones { width: 23pt; height: 27pt; margin-top: -1pt; }
+.icon.exercise-book, .icon.magnifier { width: 29pt; height: 29pt; margin-top: -1pt; }
+.verso .icon.exercise-book, .verso .icon.magnifier { transform: scaleX(-1); }
+.exercise { font-size: 15pt; line-height: 22pt; }
+.exercise > span { border-bottom: 1.4pt solid; padding-bottom: .3pt; }
+.body-copy { text-align: start; text-wrap: pretty; }
+.indent { text-indent: 12pt; }
+.example { margin-left: 12pt; }
+.example > .persian, .example > .roman { margin-right: 3pt; }
+
+/* The opening page has a title stack above the framed objectives and the office drawing. */
+#page-1 .page-body { top: 85pt; }
+.opening-titles h1 { font-size: 24pt; line-height: 30pt; }
+.opening-fa { width: max-content; font-weight: 700; font-size: 30pt; line-height: 33pt; }
+.opening-roman { font-size: 24pt; line-height: 30pt; font-weight: 700; }
+.opening-title { font-size: 16pt; line-height: 23pt; margin-top: 4pt; }
+.objectives { margin-top: 72pt; border: .75pt solid #171717; }
+.objectives-title {
+  padding: 4pt 12pt; background: #d6d6d6; font-size: 13.5pt; line-height: 18pt;
+}
+.goals {
+  display: flex; flex-direction: column; justify-content: space-between;
+  min-height: 104pt; list-style: none; padding: 6pt 12pt 8pt; font-size: 10.75pt; line-height: 15pt;
+}
+.goals li, .numbered li { display: grid; grid-template-columns: 14pt 1fr; align-items: baseline; }
+.bullet { font-size: 12pt; }
+.office { display: block; width: 286pt; height: auto; margin: 14pt auto 0; }
+
+/* Dialogue speakers share a column and the three scripts keep their own reading direction. */
+.band + .topic { margin-top: 10pt; }
+.scene { margin: 14pt 0 6pt; text-wrap: balance; }
+.keep { white-space: nowrap; }
+#page-2 .scene { min-height: 46.5pt; }
+#page-4 .scene { min-height: 31pt; }
+.dialogue {
+  display: flex; flex-direction: column; justify-content: space-between;
+  border-top: .7pt solid; border-bottom: .7pt solid; padding: 7pt 0;
+}
+#page-2 .dialogue { min-height: 299pt; }
+#page-4 .dialogue { min-height: 280pt; }
+.turn { display: grid; grid-template-columns: 16pt minmax(0, 1fr); align-items: baseline; }
+.speaker { font: 8.7pt/15.5pt Heros, sans-serif; }
+.speech { min-width: 0; }
+.fa .turn { line-height: 19pt; }
+.fa .speech { font-size: 19pt; line-height: 19pt; }
+.turn.pause { margin-top: 10pt; }
+.translation .speech { font-style: italic; }
+#page-2 .vocabulary { margin-top: 34pt; }
+#page-4 .vocabulary { margin-top: 22pt; }
+.paired-words, .pronouns { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+td { padding: 0; vertical-align: baseline; }
+.fa-cell { text-align: right; font-weight: 400; font-size: 16.25pt; }
+.tr-cell { text-align: left; }
+.words { border-left: .75pt solid; font-size: 10.1pt; line-height: 16pt; }
+.words td { padding: .8pt 4pt; }
+.words .fa-cell { line-height: 16pt; }
+.half .fa-cell { width: 30pt; }
+.half .tr-cell { width: 44pt; }
+.single .fa-cell { width: 64pt; }
+.single .tr-cell { width: 84pt; }
+.single td { padding-right: 5pt; padding-left: 5pt; }
+.continued td { padding-top: .4pt; padding-bottom: .4pt; }
+.footnote { margin-top: 22pt; font-size: 10.25pt; line-height: 14.5pt; }
+
+/* Numbered prompts, the greeting formula and the two grammar tables. */
+.section-title + .topic { margin-top: 10pt; }
+#page-3 .topic + p { margin-top: 14pt; }
+.formula { margin: 8pt 0 10pt 10pt; }
+.formula > p + p { margin-left: 9pt; }
+.phrases { margin: 8pt 0 9pt; line-height: 15pt; }
+.phrases .fa-cell { width: 60pt; }
+.phrases .tr-cell { width: 80pt; padding-left: 9pt; }
+.phrases .gloss-cell { padding-left: 8pt; }
+.note { margin-top: 5pt; }
+#page-3 .exercise { margin: 13pt 0 6pt; }
+.matching { margin: 7pt 0 0; line-height: 15pt; }
+.matching .number { width: 15pt; }
+.matching .fa-cell { width: 53pt; font-size: 16.5pt; }
+.matching .tr-cell { width: 90pt; padding-left: 8pt; }
+.matching .blank { width: 24pt; white-space: pre; }
+.matching .letter { width: 19pt; }
+.numbered { list-style: none; margin-top: 8pt; }
+.frame { border: .75pt solid; padding: 6pt; }
+.pronouns { grid-template-columns: 46fr 54fr; column-gap: 7pt; margin: 8pt 0 24pt; }
+.pronoun { font-size: 10.75pt; line-height: 15pt; }
+.pronoun .fa-cell { width: 24pt; font-size: 17pt; }
+.pronoun .tr-cell { width: 42pt; padding-left: 8pt; }
+.pronoun .gloss-cell { padding-left: 4pt; }
+.minor-title { margin: 10pt 0; }
+.verb { margin: 0 0 8pt; }
+.conjugation { margin-bottom: 16pt; }
+.forms { line-height: 15.5pt; font-size: 10.8pt; }
+.forms .fa-cell { width: 91pt; font-size: 17.5pt; }
+.forms .tr-cell { width: 123pt; padding-left: 10pt; }
+.forms .gloss-cell { padding-left: 4pt; }
+#page-6 .body-copy.indent { margin-top: 1pt; }
+#page-6 .page-body > .example { margin-top: 10pt; }
+.emphasis-example { margin-top: 7pt; }
+.closing { margin-top: 13pt; }
+#page-7 .sounds { margin-top: 13pt; }
+#page-7 .topic { margin: 19pt 0 9pt; }
+.introduction { margin-top: 8pt; }
+#page-7 .note { margin-top: 9pt; }
+
+.tones .tone { margin-left: 21pt; }
+.tones .tone + .example { margin-top: 8pt; }
+#page-8 .exercise { margin: 12pt 0 5pt; }
+#page-8 .section-title { margin: 18pt 0 9pt; }
+.agency-scene { margin: 0 0 7pt; }
+.agency { border-top: .7pt solid; padding-top: 6pt; }
+.agency-transcription { margin-top: 13pt; padding-bottom: 8pt; border-bottom: .7pt solid; }
+.questions { margin-top: 18pt; }
+
+@media screen {
+  body.reader { background: #e5e5e5; }
+  .reader .leaf { margin: 12px auto; }
+}
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>PDF text verification</title><script type="module">
+import * as pdfjsLib from './pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc='./pdf.worker.min.mjs';
+window.extractPdf=async function(url){
+const pdf=await pdfjsLib.getDocument({url}).promise;
+const pages=[];
+for(let n=1;n<=pdf.numPages;n++){
+ const page=await pdf.getPage(n);const content=await page.getTextContent();pages.push(content.items.map(i=>({str:i.str,dir:i.dir,transform:i.transform,width:i.width,height:i.height,hasEOL:i.hasEOL})));
+}
+return pages;
+};
+window.extractMarkedPdf=async function(url){
+const pdf=await pdfjsLib.getDocument({url}).promise;
+const pages=[];
+for(let n=1;n<=pdf.numPages;n++){
+ const page=await pdf.getPage(n);const content=await page.getTextContent({includeMarkedContent:true});
+ pages.push(content.items.map(i=>({type:i.type,id:i.id,tag:i.tag,str:i.str,dir:i.dir,hasEOL:i.hasEOL})));
+}
+return pages;
+};
+</script>

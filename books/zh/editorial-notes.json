@@ -1,0 +1,126 @@
+[
+  {
+    "id": "B01",
+    "source_pdf_pages": [
+      232,
+      378
+    ],
+    "old_new": [
+      [
+        "تو می‌تونی یا بستنی بخوری (و) یا کیک. نمی‌تونی هردو را بخوری!",
+        "تو می‌تونی یا بستنی بخوری (و) یا شکلات. نمی‌تونی هردو را بخوری!"
+      ],
+      [
+        "to mituni yā bastani boxori (va) yā keik. nemituni har-do rā boxori",
+        "to mituni yā bastani boxori (va) yā ŝokolāt. nemituni har-do rā boxori"
+      ]
+    ],
+    "previous_edition_decision": "保留第十一单元练习2第1题题干的巧克力，将第1项答案中的蛋糕改为巧克力；波斯文与转写同步校订。",
+    "decision": "答案卷第 1 项按第三版保留蛋糕，题干保留巧克力。"
+  },
+  {
+    "id": "B02",
+    "source_pdf_pages": [
+      196
+    ],
+    "old_new": [
+      [
+        "<td>米饭配小檗果和鸡肉</td>",
+        "<td>蚕豆饭配鸡肉</td>"
+      ]
+    ],
+    "previous_edition_decision": "菜单第11项以相互一致的波斯文菜名与转写为基准，中文改为蚕豆饭配鸡肉。",
+    "decision": "第 11 项保留第三版英文配菜释义和波斯菜名之间的差异。"
+  },
+  {
+    "id": "B03",
+    "source_pdf_pages": [
+      337,
+      437,
+      444
+    ],
+    "old_new": [
+      [
+        "沙赫里瓦尔月（伊朗历第五个月）",
+        "沙赫里瓦尔月（伊朗历第六个月）"
+      ]
+    ],
+    "previous_edition_decision": "只修正Shahrivar的月份编号为第六；保留Mordad的第五个月。",
+    "decision": "词汇表沿用第三版的第五个月，历法表的第六项保留原名。"
+  },
+  {
+    "id": "B04",
+    "source_pdf_pages": [
+      419,
+      457
+    ],
+    "old_new": [
+      [
+        "<td>最年长的；最大的</td><td class=\"fa\" lang=\"fa\" dir=\"rtl\">بزرگ‌سال</td><td class=\"tr\" lang=\"fa-Latn\" dir=\"ltr\">bozorgtarin</td>",
+        "<td>最年长的；最大的</td><td class=\"fa\" lang=\"fa\" dir=\"rtl\">بزرگترین</td><td class=\"tr\" lang=\"fa-Latn\" dir=\"ltr\">bozorgtarin</td>"
+      ]
+    ],
+    "previous_edition_decision": "保留eldest/biggest的译义与bozorgtarin，将该行波斯文改为بزرگترین。",
+    "decision": "保留第三版英波词汇表 eldest 词条中的波斯文与转写。"
+  },
+  {
+    "id": "B05",
+    "source_pdf_pages": [
+      458,
+      473
+    ],
+    "old_new": [
+      [
+        "<td>手指</td><td class=\"fa\" lang=\"fa\" dir=\"rtl\">انگشت شست</td><td class=\"tr\" lang=\"fa-Latn\" dir=\"ltr\">angoŝt-e dast</td>",
+        "<td>手指</td><td class=\"fa\" lang=\"fa\" dir=\"rtl\">انگشت دست</td><td class=\"tr\" lang=\"fa-Latn\" dir=\"ltr\">angoŝt-e dast</td>"
+      ]
+    ],
+    "previous_edition_decision": "finger词条按dast改为انگشت دست；拇指词条保留。",
+    "decision": "保留第三版英波词汇表 finger 词条中的波斯文与转写。"
+  },
+  {
+    "id": "B06",
+    "source_pdf_pages": [
+      46
+    ],
+    "old_new": [
+      [
+        "bad nistand, mersi. ŝomā ceto(u)rid? xānevāde xuband?",
+        "bad nistand, mamnun. ŝomā ceto(u)rid? xānevāde xuband?"
+      ]
+    ],
+    "previous_edition_decision": "保留波斯文ممنون及中文谢谢；该轮转写改为mamnun，与第四版同位置写法一致。",
+    "decision": "保留第三版波斯文 ممنون 与同轮转写 mersi。"
+  },
+  {
+    "id": "B07",
+    "source_pdf_pages": [
+      53,
+      55,
+      429
+    ],
+    "old_new": [
+      [
+        ">xoŝ-tib<",
+        ">xoŝ-tip<"
+      ]
+    ],
+    "previous_edition_decision": "只将第二单元词汇表该词的末辅音b改为p，不统一全书其他转写。",
+    "decision": "保留词汇表一处 xoŝ-tib。"
+  },
+  {
+    "id": "B08",
+    "source_pdf_pages": [
+      43,
+      351
+    ],
+    "old_new": [
+      [
+        "这位是 Kamram 先生。（介绍时）",
+        "这位是 Kamran 先生。（介绍时）"
+      ]
+    ],
+    "previous_edition_decision": "第一单元练习4第7题的姓名改为Kamran，与原书答案及第四版同题一致。",
+    "decision": "依照已确认的第一课样章，题干保留 Kamram，答案保留 Kamran。"
+  }
+]

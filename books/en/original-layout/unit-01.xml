@@ -1,0 +1,336 @@
+<lesson number="1" language="en" title="Unit One · Greetings">
+  <page printed="1" scan="36">
+    <div class="page-body">
+      <div class="opening-titles">
+        <h1 id="p1-unit"><span>Unit One</span></h1>
+        <p class="opening-fa" lang="fa" dir="rtl">سلام</p>
+        <p class="opening-roman" lang="fa-Latn">salām</p>
+        <p class="opening-title">Greetings</p>
+      </div>
+      <div class="objectives">
+        <h2 class="objectives-title" id="p1-objectives"><art ref="magnifier" /><span>In this unit we will look at how to:</span></h2>
+        <ul class="goals">
+          <li><span class="bullet">•</span><span>exchange greetings at various times of the day and say ‘goodbye’</span></li>
+          <li><span class="bullet">•</span><span>introduce yourself</span></li>
+          <li><span class="bullet">•</span><span>say ‘thank you’</span></li>
+          <li><span class="bullet">•</span><span>use the polite form for ‘you’, ‘he’, ‘she’</span></li>
+          <li><span class="bullet">•</span><span>ask simple ‘yes/no’ questions in the present tense</span></li>
+        </ul>
+      </div>
+      <art ref="office" />
+    </div>
+  </page>
+  <page printed="2" scan="37">
+    <header class="running"><span class="folio">2</span><span class="running-head">Unit 1:  <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="band" id="p2-dialogue-1"><art ref="speaking" /><span>Dialogue 1</span></h2>
+      <h3 class="topic" id="p2-dialogue-topic"><art ref="headphones" /><span>Greeting and leave-taking <small>(CD1; 12)</small></span></h3>
+      <p class="scene">It’s 8 a.m. at the office. Members of staff greet each other briefly and go into their offices. Later in the evening, they say goodbye.</p>
+      <div class="dialogue">
+        <div class="voices fa">
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">سلام، صبح به‌خیر.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سلام، صبح به‌خیر.</span></div>
+          <div class="turn pause" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ، شب به‌خیر.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ، شب به‌خیر.</span></div>
+        </div>
+        <div class="voices roman">
+          <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">salām. sob(h) be-xeir.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">salām. sob(h) be-xeir.</span></div>
+          <div class="turn pause"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā (h)āfez. ŝab be-xeir.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā (h)āfez. ŝab be-xeir.</span></div>
+        </div>
+        <div class="voices translation">
+          <div class="turn"><span class="speaker">A:</span><span class="speech">Hello. Good morning.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech">Hello. Good morning.</span></div>
+          <div class="turn pause"><span class="speaker">A:</span><span class="speech">Goodbye. Goodnight.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech">Goodbye. Goodnight.</span></div>
+        </div>
+      </div>
+      <h2 class="band vocabulary" id="p2-vocabulary"><art ref="alphabet" /><span>Vocabulary</span></h2>
+      <div class="paired-words">
+        <table class="words half">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">سلام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">salām</td><td class="gloss-cell">hello</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">صبح</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sob(h)</td><td class="gloss-cell">morning</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">be-xeir</td><td class="gloss-cell">may it be good</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">خدا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xodā</td><td class="gloss-cell">God</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">حافظ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hāfez</td><td class="gloss-cell">protector</td></tr>
+          </tbody>
+        </table>
+        <table class="words half">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab</td><td class="gloss-cell">night</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">روز</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ruz</td><td class="gloss-cell">day</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ظهر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">zohr</td><td class="gloss-cell">noon</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">عصر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">asr</td><td class="gloss-cell">(late) afternoon</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">سفر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">safar</td><td class="gloss-cell">journey</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </page>
+  <page printed="3" scan="38">
+    <header class="running"><span class="running-head">Unit 1: <i>Greetings</i></span><span class="folio">3</span></header>
+    <div class="page-body">
+      <h2 class="section-title" id="p3-notes"><art ref="magnifier" /><span>Language and culture notes</span></h2>
+      <h3 class="topic" id="p3-morning"><span>How to say ‘good morning’</span></h3>
+      <p>Here is the formula:</p>
+      <div class="formula">
+        <p><bdi class="persian" lang="fa" dir="rtl">صبح</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">sob(h)</bdi> morning + <bdi class="persian" lang="fa" dir="rtl">به‌خیر</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">be-xeir</bdi> may it be good =</p>
+        <p><bdi class="persian" lang="fa" dir="rtl">صبح به‌خیر</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">sob(h) be-xeir</bdi> Good morning</p>
+      </div>
+      <p>The same formula can be used to say:</p>
+      <table class="phrases">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">شب به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab be-xeir</td><td class="gloss-cell">Goodnight</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">سفر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">safar be-xeir</td><td class="gloss-cell">(Have a) good journey</td></tr>
+        </tbody>
+      </table>
+      <p>More formal:</p>
+      <table class="phrases">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">روز به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ruz be-xeir</td><td class="gloss-cell">Good day</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ظهر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">zohr be-xeir</td><td class="gloss-cell">Good mid-day/noon</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">عصر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">asr be-xeir</td><td class="gloss-cell">Good (late) afternoon</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><b>Note:</b> Younger people are expected to say <span class="keep"><bdi lang="fa" dir="rtl" class="persian">سلام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span> ‘hello’ first.</p>
+      <h2 class="exercise" id="p3-exercise-1"><art ref="exercise-book" /><span>Exercise 1</span></h2>
+      <p>Match a letter with a number. Follow the example.</p>
+      <table class="matching">
+        <tbody>
+          <tr><td class="number">1</td><td class="fa-cell" dir="rtl" lang="fa">صبح</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sobh</td><td class="blank">[b]</td><td class="letter">(a)</td><td>night</td></tr>
+          <tr><td class="number">2</td><td class="fa-cell" dir="rtl" lang="fa">سلام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">salām</td><td class="blank">[  ]</td><td class="letter">(b)</td><td>morning</td></tr>
+          <tr><td class="number">3</td><td class="fa-cell" dir="rtl" lang="fa">شب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab</td><td class="blank">[  ]</td><td class="letter">(c)</td><td>hello</td></tr>
+          <tr><td class="number">4</td><td class="fa-cell" dir="rtl" lang="fa">خدا حافظ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xodā hāfez</td><td class="blank">[  ]</td><td class="letter">(d)</td><td>good morning</td></tr>
+          <tr><td class="number">5</td><td class="fa-cell" dir="rtl" lang="fa">صبح به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sob(h) be-xeir</td><td class="blank">[  ]</td><td class="letter">(e)</td><td>goodnight</td></tr>
+          <tr><td class="number">6</td><td class="fa-cell" dir="rtl" lang="fa">شب به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab be-xeir</td><td class="blank">[  ]</td><td class="letter">(f)</td><td>goodbye</td></tr>
+        </tbody>
+      </table>
+      <h2 class="exercise" id="p3-exercise-2"><art ref="exercise-book" /><span>Exercise 2</span></h2>
+      <p>Can you say these in Persian?</p>
+      <ol class="numbered ">
+        <li><span class="number">1</span><span>Good day.</span></li>
+        <li><span class="number">2</span><span>Good afternoon.</span></li>
+        <li><span class="number">3</span><span>(Have a) good journey.</span></li>
+        <li><span class="number">4</span><span>Good mid-day/noon.</span></li>
+      </ol>
+    </div>
+  </page>
+  <page printed="4" scan="39">
+    <header class="running"><span class="folio">4</span><span class="running-head">Unit 1:  <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="band" id="p4-dialogue-2"><art ref="speaking" /><span>Dialogue 2</span></h2>
+      <h3 class="topic" id="p4-dialogue-topic"><art ref="headphones" /><span>Introducing yourself <small>(CD1; 14)</small></span></h3>
+      <p class="scene">Mr Reza Hooshangi (H) has just been called by the information desk officer (O) at the airport in Tehran.</p>
+      <div class="dialogue">
+        <div class="voices fa">
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">سلام خانم.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">O:</span><span class="speech" lang="fa" dir="rtl">سلام آقا. بفرمایید.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">ببخشید، من هوشنگی هستم. رضا هوشنگی.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">O:</span><span class="speech" lang="fa" dir="rtl">آها بله، این تلفن برای شماست.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">مرسی خانم. الو؟ ...</span></div>
+        </div>
+        <div class="voices roman">
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">salām xānom.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech" lang="fa-Latn" dir="ltr">salām āqā. befarmāyid.</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">bebaxŝid, man huŝangi hastam. rezā huŝangi.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech" lang="fa-Latn" dir="ltr">āhā bale, in telefon barāye ŝomāst.</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">mersi xānom. alou? . . .</span></div>
+        </div>
+        <div class="voices translation">
+          <div class="turn"><span class="speaker">H:</span><span class="speech">Hello madam.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech">Hello sir. What can I do for your?</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech">Sorry (to bother you). I am Hooshangi. Reza Hooshangi.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech">Ah yes, this telephone call’s for you.</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech">Thank you madam. Hello? . . .</span></div>
+        </div>
+      </div>
+      <h2 class="band vocabulary" id="p4-vocabulary"><art ref="alphabet" /><span>Vocabulary</span></h2>
+      <table class="words single">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خانم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xānom</td><td class="gloss-cell">madam</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آقا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āqā</td><td class="gloss-cell">sir, gentleman</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بفرمایید</td><td class="tr-cell" lang="fa-Latn" dir="ltr">befarmāyid</td><td class="gloss-cell">Please go ahead. OR: What can I do for you?*</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ببخشید</td><td class="tr-cell" lang="fa-Latn" dir="ltr">bebaxŝid</td><td class="gloss-cell">sorry, forgive (me)*</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">من</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man</td><td class="gloss-cell">I</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هوشنگی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">huŝangi</td><td class="gloss-cell">Hooshangi (surname)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">رضا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">rezā</td><td class="gloss-cell">Reza (male name)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </page>
+  <page printed="5" scan="40">
+    <header class="running"><span class="running-head">Unit 1: <i>Greetings</i></span><span class="folio">5</span></header>
+    <div class="page-body">
+      <table class="words single continued">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هستم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hastam</td><td class="gloss-cell">(I) am</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آها</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āhā</td><td class="gloss-cell">Ah, Aha, Oh</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بله</td><td class="tr-cell" lang="fa-Latn" dir="ltr">bale</td><td class="gloss-cell">yes</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">این</td><td class="tr-cell" lang="fa-Latn" dir="ltr">in</td><td class="gloss-cell">this</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">تلفن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">telefon</td><td class="gloss-cell">telephone (call)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">برای</td><td class="tr-cell" lang="fa-Latn" dir="ltr">barāye</td><td class="gloss-cell">for</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">شما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā</td><td class="gloss-cell">you <i>(f)</i></td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">برای شماست</td><td class="tr-cell" lang="fa-Latn" dir="ltr">barāye ŝomāst</td><td class="gloss-cell">(it)’s for you</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">مرسی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mersi</td><td class="gloss-cell">thanks</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">الو</td><td class="tr-cell" lang="fa-Latn" dir="ltr">alou</td><td class="gloss-cell">hello (telephone)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بودن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">budan</td><td class="gloss-cell">to be</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خوب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xub</td><td class="gloss-cell">fine, good, well</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هست</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hast</td><td class="gloss-cell"><i>is</i> (normally emphatic)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">دکتر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">doktor</td><td class="gloss-cell">doctor</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">اما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ammā</td><td class="gloss-cell">but</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ایشون</td><td class="tr-cell" lang="fa-Latn" dir="ltr">iŝun</td><td class="gloss-cell">s/he (polite); (originally) they</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خانمِ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xānom-e</td><td class="gloss-cell">Ms/Mrs</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آقای</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āqāye</td><td class="gloss-cell">Mr</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خوش‌حال</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xoŝ-hāl</td><td class="gloss-cell">happy</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">پیغام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">peiqām</td><td class="gloss-cell">message</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هدیه</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hedye</td><td class="gloss-cell">present, gift</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بسته</td><td class="tr-cell" lang="fa-Latn" dir="ltr">baste</td><td class="gloss-cell">parcel, gift</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">کامران</td><td class="tr-cell" lang="fa-Latn" dir="ltr">kāmrān</td><td class="gloss-cell">Kamran (male name or surname)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">احمدی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ahmadi</td><td class="gloss-cell">Ahmadi (surname)</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بلیت</td><td class="tr-cell" lang="fa-Latn" dir="ltr">belit</td><td class="gloss-cell">ticket</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ham</td><td class="gloss-cell">too, also</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خیلی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xeili</td><td class="gloss-cell">very; many; much</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ممنون</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mamnun</td><td class="gloss-cell">obliged, grateful</td></tr>
+        </tbody>
+      </table>
+      <p class="footnote">*Both of these are ‘imperative’ forms. For a grammatical explanation, please see ‘Imperative’ on pp. 93ff, 100ff, 374.</p>
+    </div>
+  </page>
+  <page printed="6" scan="41">
+    <header class="running"><span class="folio">6</span><span class="running-head">Unit 1:  <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="section-title" id="p6-notes"><art ref="magnifier" /><span>Language and culture notes</span></h2>
+      <h3 class="topic" id="p6-personal-pronouns"><span>Personal pronouns</span></h3>
+      <div class="pronouns frame">
+        <table class="pronoun singular">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">من</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man</td><td class="gloss-cell">I</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">تو</td><td class="tr-cell" lang="fa-Latn" dir="ltr">to</td><td class="gloss-cell">you <i>(inf)</i></td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">او</td><td class="tr-cell" lang="fa-Latn" dir="ltr">u</td><td class="gloss-cell">he, she</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ān</td><td class="gloss-cell">it, that</td></tr>
+          </tbody>
+        </table>
+        <table class="pronoun plural">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mā</td><td class="gloss-cell">we</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā</td><td class="gloss-cell">you <i>(f, pl)</i></td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن‌ها</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ānhā</td><td class="gloss-cell">they</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="topic" id="p6-present-title"><span>Verb ‘to be’ in the present simple tense</span></h3>
+      <h4 class="minor-title" id="p6-how-to-say"><span>How to say ‘I am fine’; ‘you are fine’; etc.</span></h4>
+      <p class="verb">Verb <span class="keep"><bdi lang="fa" dir="rtl" class="persian">بودن</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">budan</bdi></span> ‘to be’</p>
+      <div class="conjugation frame">
+        <table class="forms">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">من خوب هستم.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man xub hastam.</td><td class="gloss-cell">I am fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">تو خوب هستی.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">to xub hasti.</td><td class="gloss-cell">You <i>(inf)</i> are fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">او خوب است.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">u xub ast.</td><td class="gloss-cell">He/She is fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن خوب است.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ān xub ast.</td><td class="gloss-cell">It/That is fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ما خوب هستیم.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mā xub hastim.</td><td class="gloss-cell">We are fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شما خوب هستید.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā xub hastid.</td><td class="gloss-cell">You are fine.</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن‌ها خوب هستند.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ānhā xub hastand.</td><td class="gloss-cell">They are fine.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The verb normally comes at the end of the sentence.</p>
+      <p class="body-copy indent">The word <span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span> is the normal equivalent for the English word ‘is’ when there is no emphasis on it. However, when the English word ‘is’ does carry a stress for emphasis, its Persian equivalent would be <span class="keep"><bdi lang="fa" dir="rtl" class="persian">هست</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">hast</bdi></span>. Compare:</p>
+      <p class="example"><bdi lang="fa" dir="rtl" class="persian">او دکتر است.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">u doktor ast.</bdi>   S/he is a doctor. [No stress on ‘is’]</p>
+      <div class="emphasis-example">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">او دکتر هست اما ...</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">u doktor <i><u>hast</u></i> ammā . . .</bdi></p>
+        <p class="example">S/he <i><u>is</u></i> a doctor but . . . [e.g. s/he doesn’t have a surgery.]</p>
+      </div>
+      <p class="body-copy closing">After some vowels (such as <bdi lang="fa-Latn" dir="ltr" class="roman">ā</bdi>) <span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span> ‘is’ often loses its vowel. Thus, <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span> ‘you’ followed by <span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span> becomes <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شماست</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomāst</bdi></span>, as in this sentence from Dialogue 2:</p>
+    </div>
+  </page>
+  <page printed="7" scan="42">
+    <header class="running"><span class="running-head">Unit 1: <i>Greetings</i></span><span class="folio">7</span></header>
+    <div class="page-body">
+      <p class="example"><bdi lang="fa" dir="rtl" class="persian">این تلفن برای شماست.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">in telefon barāye ŝomāst.</bdi></p>
+      <p class="example call-meaning">This telephone call’s for you. (Note a similar shortening of ‘is’ in the English translation.)</p>
+      <p class="body-copy sounds">In colloquial Persian, the sequence of sounds <bdi lang="fa-Latn" dir="ltr" class="roman">ān</bdi> is often pronounced <bdi lang="fa-Latn" dir="ltr" class="roman">un</bdi>. Thus, <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آن</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ān</bdi></span> ‘that’/‘it’ and <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آن‌ها</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ānhā</bdi></span> ‘they’ will be written as <span class="keep"><bdi lang="fa" dir="rtl" class="persian">اون</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">un</bdi></span> and <span class="keep"><bdi lang="fa" dir="rtl" class="persian">اون‌ها</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">unhā</bdi></span> in this book to reflect their colloquial pronunciation. Similarly, the sound combination <bdi lang="fa-Latn" dir="ltr" class="roman">ām</bdi> is often pronounced <bdi lang="fa-Latn" dir="ltr" class="roman">um</bdi> in some words, e.g. <span class="keep"><bdi lang="fa" dir="rtl" class="persian">کدام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">kodām</bdi></span> ‘which’ and <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آرام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ārām</bdi></span> ‘calm’, which are pronounced <span class="keep"><bdi lang="fa" dir="rtl" class="persian">کدوم</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">kodum</bdi></span> and <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آروم</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ārum</bdi></span> respectively.</p>
+      <h3 class="topic" id="p7-polite"><span>Polite forms of ‘you’, ‘he’, ‘she’</span></h3>
+      <p class="body-copy"><span class="keep"><bdi lang="fa" dir="rtl" class="persian">تو</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">to</bdi></span> ‘you’ and its verb forms are generally used among children and between close friends and relatives of similar age or social status (spouses, siblings). <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span> ‘you’ and its verb forms are used between strangers and those who have a formal relationship, such as business people in formal meetings. A senior in age or status may use <span class="keep"><bdi lang="fa" dir="rtl" class="persian">تو</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">to</bdi></span>, and receive <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span>, when talking with a junior (compare with French <i>tu</i> and <i>vous</i>). If unsure, use <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span>.</p>
+      <p class="body-copy indent">A more polite form for <span class="keep"><bdi lang="fa" dir="rtl" class="persian">او</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">u</bdi></span> ‘he’/‘she’, would be <span class="keep"><bdi lang="fa" dir="rtl" class="persian">ایشون</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun</bdi></span> used with a plural verb form. For example, when introducing Ms or Mr Johnson, we can say:</p>
+      <div class="introduction">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">ایشون خانم جانسون هستند.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun xānom-e jānson hastand.</bdi></p>
+        <p class="example">She is Ms Johnson.</p>
+      </div>
+      <div class="introduction">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">ایشون آقای جانسون هستند.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun āqāye jānson hastand.</bdi></p>
+        <p class="example">He is Mr Johnson.</p>
+      </div>
+      <p class="body-copy note"><b>Note:</b> A direct Persian translation of ‘This is Ms/Mr Johnson’ would be impolite in this context. It would, however, be acceptable when introducing a person in a photograph (see U2D2).</p>
+      <h3 class="topic" id="p7-questions"><span>Questions</span></h3>
+      <p class="body-copy">While a statement has a falling tone, a ‘yes/no’ question uses a rising tone, as in English. Unlike English, no change in word order is necessary. Compare:</p>
+    </div>
+  </page>
+  <page printed="8" scan="43">
+    <header class="running"><span class="folio">8</span><span class="running-head">Unit 1:  <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <div class="tones">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">شما دکتر هستید.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā doktor hastid.</bdi>   You are a doctor.</p>
+        <p class="tone">(Falling tone)</p>
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">شما دکتر هستید؟</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā doktor hastid?</bdi>   Are you a doctor?</p>
+        <p class="tone">(Rising tone)</p>
+      </div>
+      <h2 class="exercise" id="p8-exercise-3"><art ref="exercise-book" /><span>Exercise 3</span></h2>
+      <p class="body-copy">Using the information in the box on p. 6, replace the word <span class="keep"><bdi lang="fa" dir="rtl" class="persian">خوب</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">xub</bdi></span> ‘fine’ with <span class="keep"><bdi lang="fa" dir="rtl" class="persian">خوش‌حال</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">xoŝ-hāl</bdi></span> ‘happy’, to produce the Persian equivalents of ‘I am happy’; ‘you are happy’, and so on.</p>
+      <h2 class="exercise" id="p8-exercise-4"><art ref="exercise-book" /><span>Exercise 4</span></h2>
+      <p>Can you say these in Persian?</p>
+      <ol class="numbered ">
+        <li><span class="number">1</span><span>Hello sir. I am Peter Brown.</span></li>
+        <li><span class="number">2</span><span>Oh yes, this message is for you.</span></li>
+        <li><span class="number">3</span><span>This present is for you.</span></li>
+        <li><span class="number">4</span><span>This present is for Mr Ahmadi.</span></li>
+        <li><span class="number">5</span><span>This parcel is for Ms Ahmadi.</span></li>
+        <li><span class="number">6</span><span>This is Ms Ahmadi. (introducing)</span></li>
+        <li><span class="number">7</span><span>This is Mr Kamram. (introducing)</span></li>
+        <li><span class="number">8</span><span>Are you Ms Johnson?</span></li>
+      </ol>
+      <h2 class="section-title" id="p8-comprehension-title"><art ref="headphones" /><span>Comprehension <small>(CD1; 16)</small></span></h2>
+      <p class="agency-scene">A has just called into a travel agency. B is the travel agent.</p>
+      <div class="voices fa agency">
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">سلام آقا.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سلام خانم. عصر به‌خیر. بفرمایید.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">عصر به‌خیر. ببخشید، شما آقای کامران هستید؟</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">بله، بفرمایید.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">من احمدی هستم.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">آها بله، خانم احمدی، این بلیت برای شماست. این پیغام هم برای شماست.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">خیلی ممنون.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سفر به‌خیر.</span></div>
+      </div>
+    </div>
+  </page>
+  <page printed="9" scan="44">
+    <header class="running"><span class="running-head">Unit 1: <i>Greetings</i></span><span class="folio">9</span></header>
+    <div class="page-body">
+      <div class="voices fa">
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">مرسی. خدا حافظ.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ.</span></div>
+      </div>
+      <div class="voices roman agency-transcription">
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">salām āqā.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">salām xānom. asr be-xeir. befarmāyid.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">asr be-xeir. bebaxŝid, ŝomā āqāye kāmrān hastid?</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">bale, befarmāyid.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">man ahmadi hastam.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">āhā bale, xānom-e ahmadi, in belit barāye ŝomāst. in peiqām ham barāye ŝomāst.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">xeili mamnun.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">safar be-xeir.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">mersi. xodā hāfez.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā hāfez.</span></div>
+      </div>
+      <ol class="numbered questions">
+        <li><span class="number">1</span><span>What time of the day is it?</span></li>
+        <li><span class="number">2</span><span>What does A want to know?</span></li>
+        <li><span class="number">3</span><span>Who is A? (What’s her name?)</span></li>
+        <li><span class="number">4</span><span>What two things is B offering A?</span></li>
+        <li><span class="number">5</span><span>What is B wishing?</span></li>
+      </ol>
+    </div>
+  </page>
+</lesson>

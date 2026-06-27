@@ -1,0 +1,336 @@
+<lesson number="1" language="zh" title="第一单元 · 问候">
+  <page printed="1" scan="36">
+    <div class="page-body">
+      <div class="opening-titles">
+        <h1 id="p1-unit"><span>第一单元</span></h1>
+        <p class="opening-fa" lang="fa" dir="rtl">سلام</p>
+        <p class="opening-roman" lang="fa-Latn">salām</p>
+        <p class="opening-title">问候</p>
+      </div>
+      <div class="objectives">
+        <h2 class="objectives-title" id="p1-objectives"><art ref="magnifier" /><span>本单元将学习如何：</span></h2>
+        <ul class="goals">
+          <li><span class="bullet">•</span><span>在一天中的不同时段互致问候，并说“再见”</span></li>
+          <li><span class="bullet">•</span><span>介绍自己</span></li>
+          <li><span class="bullet">•</span><span>说“谢谢”</span></li>
+          <li><span class="bullet">•</span><span>使用“你”“他”“她”的礼貌形式</span></li>
+          <li><span class="bullet">•</span><span>用一般现在时提出简单的是非问句</span></li>
+        </ul>
+      </div>
+      <art ref="office" />
+    </div>
+  </page>
+  <page printed="2" scan="37">
+    <header class="running"><span class="folio">2</span><span class="running-head">第 1 单元：<bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="band" id="p2-dialogue-1"><art ref="speaking" /><span>对话 1</span></h2>
+      <h3 class="topic" id="p2-dialogue-topic"><art ref="headphones" /><span>问候与告别 <small>(CD1; 12)</small></span></h3>
+      <p class="scene">早上八点，办公室里的同事们简短地互致问候，随后各自进了办公室。到了晚上，他们互道再见。</p>
+      <div class="dialogue">
+        <div class="voices fa">
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">سلام، صبح به‌خیر.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سلام، صبح به‌خیر.</span></div>
+          <div class="turn pause" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ، شب به‌خیر.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ، شب به‌خیر.</span></div>
+        </div>
+        <div class="voices roman">
+          <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">salām. sob(h) be-xeir.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">salām. sob(h) be-xeir.</span></div>
+          <div class="turn pause"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā (h)āfez. ŝab be-xeir.</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā (h)āfez. ŝab be-xeir.</span></div>
+        </div>
+        <div class="voices translation">
+          <div class="turn"><span class="speaker">A:</span><span class="speech">您好。早上好。</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech">您好。早上好。</span></div>
+          <div class="turn pause"><span class="speaker">A:</span><span class="speech">再见。晚安。</span></div>
+          <div class="turn"><span class="speaker">B:</span><span class="speech">再见。晚安。</span></div>
+        </div>
+      </div>
+      <h2 class="band vocabulary" id="p2-vocabulary"><art ref="alphabet" /><span>词汇</span></h2>
+      <div class="paired-words">
+        <table class="words half">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">سلام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">salām</td><td class="gloss-cell">你好</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">صبح</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sob(h)</td><td class="gloss-cell">早晨</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">be-xeir</td><td class="gloss-cell">愿……安好</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">خدا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xodā</td><td class="gloss-cell">上帝</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">حافظ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hāfez</td><td class="gloss-cell">保护者</td></tr>
+          </tbody>
+        </table>
+        <table class="words half">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab</td><td class="gloss-cell">夜晚</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">روز</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ruz</td><td class="gloss-cell">白天</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ظهر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">zohr</td><td class="gloss-cell">中午</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">عصر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">asr</td><td class="gloss-cell">下午（较晚时）</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">سفر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">safar</td><td class="gloss-cell">旅途</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </page>
+  <page printed="3" scan="38">
+    <header class="running"><span class="running-head">第 1 单元：<i>问候</i></span><span class="folio">3</span></header>
+    <div class="page-body">
+      <h2 class="section-title" id="p3-notes"><art ref="magnifier" /><span>语言与文化说明</span></h2>
+      <h3 class="topic" id="p3-morning"><span>怎样说“早上好”</span></h3>
+      <p>表达式如下：</p>
+      <div class="formula">
+        <p><bdi class="persian" lang="fa" dir="rtl">صبح</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">sob(h)</bdi> 早晨 + <bdi class="persian" lang="fa" dir="rtl">به‌خیر</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">be-xeir</bdi> 愿……安好 =</p>
+        <p><bdi class="persian" lang="fa" dir="rtl">صبح به‌خیر</bdi> <bdi class="roman" lang="fa-Latn" dir="ltr">sob(h) be-xeir</bdi> 早上好</p>
+      </div>
+      <p>同一表达式也可以用来说：</p>
+      <table class="phrases">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">شب به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab be-xeir</td><td class="gloss-cell">晚安</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">سفر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">safar be-xeir</td><td class="gloss-cell">祝旅途愉快</td></tr>
+        </tbody>
+      </table>
+      <p>更正式的说法：</p>
+      <table class="phrases">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">روز به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ruz be-xeir</td><td class="gloss-cell">日安</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ظهر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">zohr be-xeir</td><td class="gloss-cell">中午好</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">عصر به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">asr be-xeir</td><td class="gloss-cell">下午好（偏晚时段）</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><b>注：</b>按礼仪，年纪较轻的人应先说 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">سلام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span>“您好”。</p>
+      <h2 class="exercise" id="p3-exercise-1"><art ref="exercise-book" /><span>练习 1</span></h2>
+      <p>把字母与数字配对。请参照示例。</p>
+      <table class="matching">
+        <tbody>
+          <tr><td class="number">1</td><td class="fa-cell" dir="rtl" lang="fa">صبح</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sobh</td><td class="blank">[b]</td><td class="letter">(a)</td><td>夜晚</td></tr>
+          <tr><td class="number">2</td><td class="fa-cell" dir="rtl" lang="fa">سلام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">salām</td><td class="blank">[  ]</td><td class="letter">(b)</td><td>早晨</td></tr>
+          <tr><td class="number">3</td><td class="fa-cell" dir="rtl" lang="fa">شب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab</td><td class="blank">[  ]</td><td class="letter">(c)</td><td>你好</td></tr>
+          <tr><td class="number">4</td><td class="fa-cell" dir="rtl" lang="fa">خدا حافظ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xodā hāfez</td><td class="blank">[  ]</td><td class="letter">(d)</td><td>早上好</td></tr>
+          <tr><td class="number">5</td><td class="fa-cell" dir="rtl" lang="fa">صبح به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">sob(h) be-xeir</td><td class="blank">[  ]</td><td class="letter">(e)</td><td>晚安</td></tr>
+          <tr><td class="number">6</td><td class="fa-cell" dir="rtl" lang="fa">شب به‌خیر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝab be-xeir</td><td class="blank">[  ]</td><td class="letter">(f)</td><td>再见</td></tr>
+        </tbody>
+      </table>
+      <h2 class="exercise" id="p3-exercise-2"><art ref="exercise-book" /><span>练习 2</span></h2>
+      <p>你能用波斯语说出下面这些话吗？</p>
+      <ol class="numbered ">
+        <li><span class="number">1</span><span>日安。</span></li>
+        <li><span class="number">2</span><span>下午好。</span></li>
+        <li><span class="number">3</span><span>祝旅途愉快。</span></li>
+        <li><span class="number">4</span><span>中午好。</span></li>
+      </ol>
+    </div>
+  </page>
+  <page printed="4" scan="39">
+    <header class="running"><span class="folio">4</span><span class="running-head">第 1 单元：<bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="band" id="p4-dialogue-2"><art ref="speaking" /><span>对话 2</span></h2>
+      <h3 class="topic" id="p4-dialogue-topic"><art ref="headphones" /><span>自我介绍 <small>(CD1; 14)</small></span></h3>
+      <p class="scene">德黑兰机场问讯处的<span class="keep">工作人员（O）</span>刚刚叫到了<span class="keep">礼萨·胡尚吉先生（H）</span>。</p>
+      <div class="dialogue">
+        <div class="voices fa">
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">سلام خانم.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">O:</span><span class="speech" lang="fa" dir="rtl">سلام آقا. بفرمایید.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">ببخشید، من هوشنگی هستم. رضا هوشنگی.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">O:</span><span class="speech" lang="fa" dir="rtl">آها بله، این تلفن برای شماست.</span></div>
+          <div class="turn" dir="rtl"><span class="speaker" dir="rtl">H:</span><span class="speech" lang="fa" dir="rtl">مرسی خانم. الو؟ ...</span></div>
+        </div>
+        <div class="voices roman">
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">salām xānom.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech" lang="fa-Latn" dir="ltr">salām āqā. befarmāyid.</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">bebaxŝid, man huŝangi hastam. rezā huŝangi.</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech" lang="fa-Latn" dir="ltr">āhā bale, in telefon barāye ŝomāst.</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech" lang="fa-Latn" dir="ltr">mersi xānom. alou? . . .</span></div>
+        </div>
+        <div class="voices translation">
+          <div class="turn"><span class="speaker">H:</span><span class="speech">您好，女士。</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech">您好，先生。我能为您做些什么？</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech">对不起，打扰您了。我是胡尚吉，礼萨·胡尚吉。</span></div>
+          <div class="turn"><span class="speaker">O:</span><span class="speech">啊，对了，这个电话是找您的。</span></div>
+          <div class="turn"><span class="speaker">H:</span><span class="speech">谢谢您，女士。喂？……</span></div>
+        </div>
+      </div>
+      <h2 class="band vocabulary" id="p4-vocabulary"><art ref="alphabet" /><span>词汇</span></h2>
+      <table class="words single">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خانم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xānom</td><td class="gloss-cell">女士</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آقا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āqā</td><td class="gloss-cell">先生，绅士</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بفرمایید</td><td class="tr-cell" lang="fa-Latn" dir="ltr">befarmāyid</td><td class="gloss-cell">请讲。或：我能为您做些什么？*</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ببخشید</td><td class="tr-cell" lang="fa-Latn" dir="ltr">bebaxŝid</td><td class="gloss-cell">对不起，原谅（我）*</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">من</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man</td><td class="gloss-cell">我</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هوشنگی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">huŝangi</td><td class="gloss-cell">胡尚吉（姓氏）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">رضا</td><td class="tr-cell" lang="fa-Latn" dir="ltr">rezā</td><td class="gloss-cell">礼萨（男子名）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </page>
+  <page printed="5" scan="40">
+    <header class="running"><span class="running-head">第 1 单元：<i>问候</i></span><span class="folio">5</span></header>
+    <div class="page-body">
+      <table class="words single continued">
+        <tbody>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هستم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hastam</td><td class="gloss-cell">（我）是</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آها</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āhā</td><td class="gloss-cell">啊，啊哈，哦</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بله</td><td class="tr-cell" lang="fa-Latn" dir="ltr">bale</td><td class="gloss-cell">是的</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">این</td><td class="tr-cell" lang="fa-Latn" dir="ltr">in</td><td class="gloss-cell">这，这个</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">تلفن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">telefon</td><td class="gloss-cell">电话（来电）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">برای</td><td class="tr-cell" lang="fa-Latn" dir="ltr">barāye</td><td class="gloss-cell">为，给</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">شما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā</td><td class="gloss-cell">您<i>（敬称）</i></td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">برای شماست</td><td class="tr-cell" lang="fa-Latn" dir="ltr">barāye ŝomāst</td><td class="gloss-cell">（这）是给您的</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">مرسی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mersi</td><td class="gloss-cell">谢谢</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">الو</td><td class="tr-cell" lang="fa-Latn" dir="ltr">alou</td><td class="gloss-cell">喂（接电话时）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بودن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">budan</td><td class="gloss-cell">是</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خوب</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xub</td><td class="gloss-cell">好，不错，安好</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هست</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hast</td><td class="gloss-cell"><i>是</i>（通常带强调）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">دکتر</td><td class="tr-cell" lang="fa-Latn" dir="ltr">doktor</td><td class="gloss-cell">医生</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">اما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ammā</td><td class="gloss-cell">但是</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ایشون</td><td class="tr-cell" lang="fa-Latn" dir="ltr">iŝun</td><td class="gloss-cell">他／她（敬称），原意为“他们”</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خانمِ</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xānom-e</td><td class="gloss-cell">女士／夫人</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">آقای</td><td class="tr-cell" lang="fa-Latn" dir="ltr">āqāye</td><td class="gloss-cell">先生</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خوش‌حال</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xoŝ-hāl</td><td class="gloss-cell">高兴的</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">پیغام</td><td class="tr-cell" lang="fa-Latn" dir="ltr">peiqām</td><td class="gloss-cell">口信</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هدیه</td><td class="tr-cell" lang="fa-Latn" dir="ltr">hedye</td><td class="gloss-cell">礼物，赠品</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بسته</td><td class="tr-cell" lang="fa-Latn" dir="ltr">baste</td><td class="gloss-cell">包裹，礼物</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">کامران</td><td class="tr-cell" lang="fa-Latn" dir="ltr">kāmrān</td><td class="gloss-cell">卡姆兰（男子名或姓氏）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">احمدی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ahmadi</td><td class="gloss-cell">阿赫马迪（姓氏）</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">بلیت</td><td class="tr-cell" lang="fa-Latn" dir="ltr">belit</td><td class="gloss-cell">票</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">هم</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ham</td><td class="gloss-cell">也，还</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">خیلی</td><td class="tr-cell" lang="fa-Latn" dir="ltr">xeili</td><td class="gloss-cell">很；许多；大量</td></tr>
+          <tr><td class="fa-cell" dir="rtl" lang="fa">ممنون</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mamnun</td><td class="gloss-cell">感激，感谢</td></tr>
+        </tbody>
+      </table>
+      <p class="footnote">* 这两项都是“祈使式”。语法说明见“祈使式”：第 93 页起、第 100 页起，以及第 374 页。</p>
+    </div>
+  </page>
+  <page printed="6" scan="41">
+    <header class="running"><span class="folio">6</span><span class="running-head">第 1 单元：<bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <h2 class="section-title" id="p6-notes"><art ref="magnifier" /><span>语言与文化说明</span></h2>
+      <h3 class="topic" id="p6-personal-pronouns"><span>人称代词</span></h3>
+      <div class="pronouns frame">
+        <table class="pronoun singular">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">من</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man</td><td class="gloss-cell">我</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">تو</td><td class="tr-cell" lang="fa-Latn" dir="ltr">to</td><td class="gloss-cell">你<i>（非正式）</i></td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">او</td><td class="tr-cell" lang="fa-Latn" dir="ltr">u</td><td class="gloss-cell">他，她</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ān</td><td class="gloss-cell">它，那个</td></tr>
+          </tbody>
+        </table>
+        <table class="pronoun plural">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mā</td><td class="gloss-cell">我们</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شما</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā</td><td class="gloss-cell">您／你们<i>（敬、复）</i></td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن‌ها</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ānhā</td><td class="gloss-cell">他们</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="topic" id="p6-present-title"><span>动词“是”的一般现在时</span></h3>
+      <h4 class="minor-title" id="p6-how-to-say"><span>怎样说“我很好”“你很好”等</span></h4>
+      <p class="verb">动词 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">بودن</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">budan</bdi></span>“是”</p>
+      <div class="conjugation frame">
+        <table class="forms">
+          <tbody>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">من خوب هستم.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">man xub hastam.</td><td class="gloss-cell">我很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">تو خوب هستی.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">to xub hasti.</td><td class="gloss-cell">你<i>（非正式）</i>很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">او خوب است.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">u xub ast.</td><td class="gloss-cell">他／她很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن خوب است.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ān xub ast.</td><td class="gloss-cell">它／那个很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">ما خوب هستیم.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">mā xub hastim.</td><td class="gloss-cell">我们很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">شما خوب هستید.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ŝomā xub hastid.</td><td class="gloss-cell">您／你们很好。</td></tr>
+            <tr><td class="fa-cell" dir="rtl" lang="fa">آن‌ها خوب هستند.</td><td class="tr-cell" lang="fa-Latn" dir="ltr">ānhā xub hastand.</td><td class="gloss-cell">他们很好。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>动词通常位于句末。</p>
+      <p class="body-copy indent">英语的“is”不带强调重音时，在波斯语里通常对应 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span>。但英语的“is”带有强调重音时，相应的波斯语形式就是 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">هست</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">hast</bdi></span>。<span class="keep">请比较：</span></p>
+      <p class="example"><bdi lang="fa" dir="rtl" class="persian">او دکتر است.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">u doktor ast.</bdi>   他／她是医生。［“是”不重读］</p>
+      <div class="emphasis-example">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">او دکتر هست اما ...</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">u doktor <i><u>hast</u></i> ammā . . .</bdi></p>
+        <p class="example">他／她<i><u>是</u></i>医生，但……［例如，他／她没有诊所。］</p>
+      </div>
+      <p class="body-copy closing">在某些元音（如 <bdi lang="fa-Latn" dir="ltr" class="roman">ā</bdi>）之后，<span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span>“是”常省去自己的元音。因此，<span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span>“您／你们”后接 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">است</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ast</bdi></span> 时，就成了 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شماست</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomāst</bdi></span>。对话 2 中的这句话就是一例：</p>
+    </div>
+  </page>
+  <page printed="7" scan="42">
+    <header class="running"><span class="running-head">第 1 单元：<i>问候</i></span><span class="folio">7</span></header>
+    <div class="page-body">
+      <p class="example"><bdi lang="fa" dir="rtl" class="persian">این تلفن برای شماست.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">in telefon barāye ŝomāst.</bdi></p>
+      <p class="example call-meaning">这个电话是找您的。（英语译文 This telephone call’s for you. 中的“is”也有类似的缩略。）</p>
+      <p class="body-copy sounds">在波斯语口语中，<bdi lang="fa-Latn" dir="ltr" class="roman">ān</bdi> 这一组音常读作 <bdi lang="fa-Latn" dir="ltr" class="roman">un</bdi>。所以本书把 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آن</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ān</bdi></span>“那个／它”和 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آن‌ها</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ānhā</bdi></span>“他们”写作 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">اون</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">un</bdi></span> 和 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">اون‌ها</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">unhā</bdi></span>，以反映口语发音。同样，在有些词中，<bdi lang="fa-Latn" dir="ltr" class="roman">ām</bdi> 也常读作 <bdi lang="fa-Latn" dir="ltr" class="roman">um</bdi>。例如 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">کدام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">kodām</bdi></span>“哪个”和 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آرام</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ārām</bdi></span>“平静的”，在口语中分别读作 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">کدوم</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">kodum</bdi></span> 和 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">آروم</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ārum</bdi></span>。</p>
+      <h3 class="topic" id="p7-polite"><span>“你”“他”“她”的礼貌形式</span></h3>
+      <p class="body-copy"><span class="keep"><bdi lang="fa" dir="rtl" class="persian">تو</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">to</bdi></span>“你”及其动词形式通常用于儿童之间，也用于年龄或社会地位相近的亲友之间，如夫妻、兄弟姐妹。 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span>“您”及其动词形式用于陌生人之间或有正式关系的人之间，例如在正式会议上交谈的商界人士。年长者或地位较高者与晚辈交谈时，可以用 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">تو</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">to</bdi></span> 称呼对方，而对方用 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span> 回应（可比较法语的 <i>tu</i> 和 <i>vous</i>）。若不确定该用哪一种，就用 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">شما</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā</bdi></span>。</p>
+      <p class="body-copy indent"><span class="keep"><bdi lang="fa" dir="rtl" class="persian">او</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">u</bdi></span>“他／她”的敬称是 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">ایشون</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun</bdi></span>，与复数动词形式连用。例如，介绍约翰逊女士或约翰逊先生时，可以说：</p>
+      <div class="introduction">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">ایشون خانم جانسون هستند.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun xānom-e jānson hastand.</bdi></p>
+        <p class="example">她是约翰逊女士。</p>
+      </div>
+      <div class="introduction">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">ایشون آقای جانسون هستند.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">iŝun āqāye jānson hastand.</bdi></p>
+        <p class="example">他是约翰逊先生。</p>
+      </div>
+      <p class="body-copy note"><b>注：</b>在这个场合，把“这位是约翰逊女士／先生”直接译成波斯语会显得不礼貌。不过，介绍照片中的人时可以这么说<span class="keep">（见第 2 单元对话 2）</span>。</p>
+      <h3 class="topic" id="p7-questions"><span>疑问句</span></h3>
+      <p class="body-copy">陈述句用降调，是非问句用升调，这一点与英语相同。与英语不同的是，波斯语无需改变语序。<span class="keep">请比较：</span></p>
+    </div>
+  </page>
+  <page printed="8" scan="43">
+    <header class="running"><span class="folio">8</span><span class="running-head">第 1 单元：<bdi lang="fa-Latn" dir="ltr" class="roman">salām</bdi></span></header>
+    <div class="page-body">
+      <div class="tones">
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">شما دکتر هستید.</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā doktor hastid.</bdi>   您是医生。</p>
+        <p class="tone">（降调）</p>
+        <p class="example"><bdi lang="fa" dir="rtl" class="persian">شما دکتر هستید؟</bdi>   <bdi lang="fa-Latn" dir="ltr" class="roman">ŝomā doktor hastid?</bdi>   您是医生吗？</p>
+        <p class="tone">（升调）</p>
+      </div>
+      <h2 class="exercise" id="p8-exercise-3"><art ref="exercise-book" /><span>练习 3</span></h2>
+      <p class="body-copy">根据第 6 页框内的信息，把 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">خوب</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">xub</bdi></span>“好”换成 <span class="keep"><bdi lang="fa" dir="rtl" class="persian">خوش‌حال</bdi> <bdi lang="fa-Latn" dir="ltr" class="roman">xoŝ-hāl</bdi></span>“高兴”，说出相当于“我很高兴”“你很高兴”等意思的波斯语句子。</p>
+      <h2 class="exercise" id="p8-exercise-4"><art ref="exercise-book" /><span>练习 4</span></h2>
+      <p>你能用波斯语说出下面这些话吗？</p>
+      <ol class="numbered ">
+        <li><span class="number">1</span><span>您好，先生。我是彼得·布朗。</span></li>
+        <li><span class="number">2</span><span>哦，是的，这条口信是给您的。</span></li>
+        <li><span class="number">3</span><span>这份礼物是给您的。</span></li>
+        <li><span class="number">4</span><span>这份礼物是给阿赫马迪先生的。</span></li>
+        <li><span class="number">5</span><span>这个包裹是给阿赫马迪女士的。</span></li>
+        <li><span class="number">6</span><span>这位是阿赫马迪女士。（介绍时）</span></li>
+        <li><span class="number">7</span><span>这位是 Kamram 先生。（介绍时）</span></li>
+        <li><span class="number">8</span><span>您是约翰逊女士吗？</span></li>
+      </ol>
+      <h2 class="section-title" id="p8-comprehension-title"><art ref="headphones" /><span>理解练习 <small>(CD1; 16)</small></span></h2>
+      <p class="agency-scene">A 刚刚走进一家旅行社。B 是旅行社工作人员。</p>
+      <div class="voices fa agency">
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">سلام آقا.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سلام خانم. عصر به‌خیر. بفرمایید.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">عصر به‌خیر. ببخشید، شما آقای کامران هستید؟</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">بله، بفرمایید.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">من احمدی هستم.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">آها بله، خانم احمدی، این بلیت برای شماست. این پیغام هم برای شماست.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">خیلی ممنون.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">سفر به‌خیر.</span></div>
+      </div>
+    </div>
+  </page>
+  <page printed="9" scan="44">
+    <header class="running"><span class="running-head">第 1 单元：<i>问候</i></span><span class="folio">9</span></header>
+    <div class="page-body">
+      <div class="voices fa">
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">A:</span><span class="speech" lang="fa" dir="rtl">مرسی. خدا حافظ.</span></div>
+        <div class="turn" dir="rtl"><span class="speaker" dir="rtl">B:</span><span class="speech" lang="fa" dir="rtl">خدا حافظ.</span></div>
+      </div>
+      <div class="voices roman agency-transcription">
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">salām āqā.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">salām xānom. asr be-xeir. befarmāyid.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">asr be-xeir. bebaxŝid, ŝomā āqāye kāmrān hastid?</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">bale, befarmāyid.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">man ahmadi hastam.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">āhā bale, xānom-e ahmadi, in belit barāye ŝomāst. in peiqām ham barāye ŝomāst.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">xeili mamnun.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">safar be-xeir.</span></div>
+        <div class="turn"><span class="speaker">A:</span><span class="speech" lang="fa-Latn" dir="ltr">mersi. xodā hāfez.</span></div>
+        <div class="turn"><span class="speaker">B:</span><span class="speech" lang="fa-Latn" dir="ltr">xodā hāfez.</span></div>
+      </div>
+      <ol class="numbered questions">
+        <li><span class="number">1</span><span>现在是一天中的哪个时段？</span></li>
+        <li><span class="number">2</span><span>A 想知道什么？</span></li>
+        <li><span class="number">3</span><span>A 是谁？（她叫什么名字？）</span></li>
+        <li><span class="number">4</span><span>B 要给 A 哪两样东西？</span></li>
+        <li><span class="number">5</span><span>B 表达了什么祝愿？</span></li>
+      </ol>
+    </div>
+  </page>
+</lesson>

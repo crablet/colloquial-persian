@@ -1,0 +1,22 @@
+/local/
+/dist/
+/build/
+
+# build.py also creates these under a custom --output-dir.
+.typeset-en-*/
+.typeset-zh-*/
+.en.lock
+.zh.lock
+
+# Generated files from the PDF proofing tools when run from the repository root.
+/qa/book/
+/qa/pdfjs
+/qa/extracted.json
+/qa/reader-text.json
+/qa/pdfjs-sample-native-text.json
+/qa/font-derivation.json
+
+/.venv/
+__pycache__/
+*.pyc
+.DS_Store

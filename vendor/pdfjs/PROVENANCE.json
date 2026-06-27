@@ -1,0 +1,11 @@
+{
+  "package": "pdfjs-dist",
+  "version": "6.5.438",
+  "upstream": "https://github.com/mozilla/pdf.js",
+  "license_source": "https://raw.githubusercontent.com/mozilla/pdf.js/v6.5.438/LICENSE",
+  "files": {
+    "pdf.min.mjs": "3a88402882cfa3e7e72c2c9b5149f52f0f88baf1c5b62aa11a41abdbc2072440",
+    "pdf.worker.min.mjs": "1e64c8240e54735ec5913b37acd5134747799cb8c6bb3777c70adbc01232d2aa",
+    "LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  }
+}

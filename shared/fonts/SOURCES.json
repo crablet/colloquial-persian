@@ -1,0 +1,12 @@
+{
+  "fonts": [
+    {
+      "file": "NotoSansCJKSC-Bold.otf",
+      "sha256": "46b12b4e3489579870529d76fadc9621c9ef3c5ce2aa796b15dd4d5475970311",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "license_file": "OFL-Noto-CJK.txt",
+      "license_from_font": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+    }
+  ]
+}

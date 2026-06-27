@@ -1,0 +1,250 @@
+{
+  "language": "en",
+  "title": "Colloquial Persian: The Complete Course for Beginners",
+  "author": "Abdi Rafiee",
+  "identifier": "urn:uuid:d7884420-8e9d-4784-9ef3-8c88bbdd6f15",
+  "source_pdf_sha256": "98872efcc2bc1bf2f17b75fb13675d446e5b24ae07fb9e5866a4959c8984ef5c",
+  "source_edition": "Routledge, third edition, 2011",
+  "chapters": [
+    {
+      "id": "cover",
+      "title": "Cover",
+      "source_pages": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "title-page",
+      "title": "Title page",
+      "source_pages": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "copyright",
+      "title": "Copyright",
+      "source_pages": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "contents",
+      "title": "Contents",
+      "source_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "acknowledgements",
+      "title": "Acknowledgements",
+      "source_pages": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "source_pages": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "reading-writing",
+      "title": "Reading and writing in Persian",
+      "source_pages": [
+        14,
+        32
+      ]
+    },
+    {
+      "id": "writing-guidelines",
+      "title": "Guidelines for Persian writing",
+      "source_pages": [
+        33,
+        35
+      ]
+    },
+    {
+      "id": "unit-01",
+      "title": "Unit 1. Greetings",
+      "source_pages": [
+        36,
+        44
+      ]
+    },
+    {
+      "id": "unit-02",
+      "title": "Unit 2. Enquiring about health",
+      "source_pages": [
+        45,
+        62
+      ]
+    },
+    {
+      "id": "unit-03",
+      "title": "Unit 3. Where are you from?",
+      "source_pages": [
+        63,
+        76
+      ]
+    },
+    {
+      "id": "unit-04",
+      "title": "Unit 4. What did you do at the weekend?",
+      "source_pages": [
+        77,
+        95
+      ]
+    },
+    {
+      "id": "unit-05",
+      "title": "Unit 5. Where’s your home?",
+      "source_pages": [
+        96,
+        116
+      ]
+    },
+    {
+      "id": "unit-06",
+      "title": "Unit 6. Arriving in Tehran",
+      "source_pages": [
+        117,
+        140
+      ]
+    },
+    {
+      "id": "unit-07",
+      "title": "Unit 7. In Iran",
+      "source_pages": [
+        141,
+        161
+      ]
+    },
+    {
+      "id": "unit-08",
+      "title": "Unit 8. Street talk",
+      "source_pages": [
+        162,
+        185
+      ]
+    },
+    {
+      "id": "unit-09",
+      "title": "Unit 9. Are you hungry?",
+      "source_pages": [
+        186,
+        206
+      ]
+    },
+    {
+      "id": "unit-10",
+      "title": "Unit 10. Emergency situations",
+      "source_pages": [
+        207,
+        225
+      ]
+    },
+    {
+      "id": "unit-11",
+      "title": "Unit 11. Home",
+      "source_pages": [
+        226,
+        241
+      ]
+    },
+    {
+      "id": "unit-12",
+      "title": "Unit 12. Going out",
+      "source_pages": [
+        242,
+        260
+      ]
+    },
+    {
+      "id": "unit-13",
+      "title": "Unit 13. Shopping",
+      "source_pages": [
+        261,
+        281
+      ]
+    },
+    {
+      "id": "unit-14",
+      "title": "Unit 14. Services",
+      "source_pages": [
+        282,
+        298
+      ]
+    },
+    {
+      "id": "unit-15",
+      "title": "Unit 15. Health and hygiene",
+      "source_pages": [
+        299,
+        314
+      ]
+    },
+    {
+      "id": "unit-16",
+      "title": "Unit 16. Relations with other people",
+      "source_pages": [
+        315,
+        332
+      ]
+    },
+    {
+      "id": "unit-17",
+      "title": "Unit 17. Business and foreign languages",
+      "source_pages": [
+        333,
+        349
+      ]
+    },
+    {
+      "id": "exercise-answers",
+      "title": "Key to the exercises",
+      "source_pages": [
+        350,
+        395
+      ]
+    },
+    {
+      "id": "reference-grammar",
+      "title": "Reference grammar",
+      "source_pages": [
+        396,
+        412
+      ]
+    },
+    {
+      "id": "persian-english-glossary",
+      "title": "Persian–English glossary",
+      "source_pages": [
+        413,
+        450
+      ]
+    },
+    {
+      "id": "english-persian-glossary",
+      "title": "English–Persian glossary",
+      "source_pages": [
+        451,
+        484
+      ]
+    },
+    {
+      "id": "index",
+      "title": "Index",
+      "source_pages": [
+        485,
+        489
+      ]
+    }
+  ]
+}

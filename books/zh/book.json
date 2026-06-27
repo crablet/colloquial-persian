@@ -1,0 +1,250 @@
+{
+  "language": "zh-CN",
+  "title": "Colloquial Persian：波斯语口语（中文版）",
+  "author": "Abdi Rafiee",
+  "identifier": "urn:uuid:901ddf0b-a72e-4d9f-af5c-0b576ea19578",
+  "source_pdf_sha256": "98872efcc2bc1bf2f17b75fb13675d446e5b24ae07fb9e5866a4959c8984ef5c",
+  "source_edition": "Routledge, third edition, 2011",
+  "chapters": [
+    {
+      "id": "cover",
+      "title": "封面",
+      "source_pages": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "title-page",
+      "title": "扉页",
+      "source_pages": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "copyright",
+      "title": "版权页",
+      "source_pages": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "contents",
+      "title": "目录",
+      "source_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "acknowledgements",
+      "title": "致谢",
+      "source_pages": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "introduction",
+      "title": "导论",
+      "source_pages": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "reading-writing",
+      "title": "波斯语读写",
+      "source_pages": [
+        14,
+        32
+      ]
+    },
+    {
+      "id": "writing-guidelines",
+      "title": "波斯语书写指南",
+      "source_pages": [
+        33,
+        35
+      ]
+    },
+    {
+      "id": "unit-01",
+      "title": "问候",
+      "source_pages": [
+        36,
+        44
+      ]
+    },
+    {
+      "id": "unit-02",
+      "title": "问候身体状况",
+      "source_pages": [
+        45,
+        62
+      ]
+    },
+    {
+      "id": "unit-03",
+      "title": "您来自哪里？",
+      "source_pages": [
+        63,
+        76
+      ]
+    },
+    {
+      "id": "unit-04",
+      "title": "您周末做了什么？",
+      "source_pages": [
+        77,
+        95
+      ]
+    },
+    {
+      "id": "unit-05",
+      "title": "您家在哪里？",
+      "source_pages": [
+        96,
+        116
+      ]
+    },
+    {
+      "id": "unit-06",
+      "title": "抵达德黑兰",
+      "source_pages": [
+        117,
+        140
+      ]
+    },
+    {
+      "id": "unit-07",
+      "title": "在伊朗",
+      "source_pages": [
+        141,
+        161
+      ]
+    },
+    {
+      "id": "unit-08",
+      "title": "街头交谈",
+      "source_pages": [
+        162,
+        185
+      ]
+    },
+    {
+      "id": "unit-09",
+      "title": "您饿了吗？",
+      "source_pages": [
+        186,
+        206
+      ]
+    },
+    {
+      "id": "unit-10",
+      "title": "紧急情况",
+      "source_pages": [
+        207,
+        225
+      ]
+    },
+    {
+      "id": "unit-11",
+      "title": "家居",
+      "source_pages": [
+        226,
+        241
+      ]
+    },
+    {
+      "id": "unit-12",
+      "title": "外出游玩",
+      "source_pages": [
+        242,
+        260
+      ]
+    },
+    {
+      "id": "unit-13",
+      "title": "购物",
+      "source_pages": [
+        261,
+        281
+      ]
+    },
+    {
+      "id": "unit-14",
+      "title": "各类服务",
+      "source_pages": [
+        282,
+        298
+      ]
+    },
+    {
+      "id": "unit-15",
+      "title": "健康与卫生",
+      "source_pages": [
+        299,
+        314
+      ]
+    },
+    {
+      "id": "unit-16",
+      "title": "与人交往",
+      "source_pages": [
+        315,
+        332
+      ]
+    },
+    {
+      "id": "unit-17",
+      "title": "商务与外语",
+      "source_pages": [
+        333,
+        349
+      ]
+    },
+    {
+      "id": "exercise-answers",
+      "title": "练习答案",
+      "source_pages": [
+        350,
+        395
+      ]
+    },
+    {
+      "id": "reference-grammar",
+      "title": "语法参考",
+      "source_pages": [
+        396,
+        412
+      ]
+    },
+    {
+      "id": "persian-chinese-glossary",
+      "title": "波斯语—中文词汇表",
+      "source_pages": [
+        413,
+        450
+      ]
+    },
+    {
+      "id": "chinese-persian-glossary",
+      "title": "中文—波斯语词汇表",
+      "source_pages": [
+        451,
+        484
+      ]
+    },
+    {
+      "id": "index",
+      "title": "索引",
+      "source_pages": [
+        485,
+        489
+      ]
+    }
+  ]
+}

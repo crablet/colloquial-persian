@@ -1,0 +1,84 @@
+name: Publish ebooks
+
+on:
+  push:
+    tags: ['**']
+
+permissions: {}
+
+jobs:
+  release:
+    # GitHub evaluates this before allocating a runner, including on private tag pushes.
+    if: github.event.repository.visibility == 'public' && github.event.created == true && github.event.deleted == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: ebook-release-${{ github.ref }}
+      cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+
+      - name: Install the current Google Chrome Stable and build dependencies
+        run: |
+          curl --fail --location --silent --show-error --retry 3 \
+            https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb \
+            --output "$RUNNER_TEMP/google-chrome-stable.deb"
+          sudo apt-get update -qq
+          sudo apt-get install --yes --no-install-recommends "$RUNNER_TEMP/google-chrome-stable.deb"
+          chrome=$(command -v google-chrome-stable)
+          echo "PERSIAN_BOOK_CHROME=$chrome" >> "$GITHUB_ENV"
+          cat /etc/os-release
+          "$chrome" --version
+          python --version
+          python -m pip install --no-cache-dir --requirement requirements.txt
+
+      - name: Build and verify both editions
+        run: |
+          python build.py zh
+          python build.py en
+
+      - name: Validate both EPUBs
+        working-directory: ${{ runner.temp }}
+        env:
+          EPUBCHECK_VERSION: '5.4.0'
+        run: |
+          curl --fail --location --silent --show-error --retry 3 \
+            "https://github.com/w3c/epubcheck/releases/download/v$EPUBCHECK_VERSION/epubcheck-$EPUBCHECK_VERSION.zip" \
+            --output epubcheck.zip
+          echo '33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c  epubcheck.zip' | sha256sum --check
+          python -m zipfile -e epubcheck.zip .
+          for edition in zh en; do
+            java -jar "epubcheck-$EPUBCHECK_VERSION/epubcheck.jar" "$GITHUB_WORKSPACE/dist/colloquial-persian-$edition.epub"
+          done
+
+      - name: Package the offline readers and checksum all six downloads
+        run: |
+          assets="$RUNNER_TEMP/release-assets"
+          mkdir "$assets"
+          for edition in zh en; do
+            stem="colloquial-persian-$edition"
+            cp "dist/$stem.pdf" "dist/$stem.epub" "$assets/"
+            (
+              cd "dist/$edition"
+              test -s index.html
+              python -m zipfile -c "$assets/$stem-offline.zip" ./*
+            )
+          done
+          cd "$assets"
+          sha256sum colloquial-persian-* > SHA256SUMS
+
+      - name: Publish the checked files to the tag's GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: bash .github/scripts/publish-release.sh "$RUNNER_TEMP/release-assets"
