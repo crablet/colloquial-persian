@@ -206,10 +206,12 @@ MEASURE = """() => {
         }
       }
     }
-    const sign=page.querySelector('.sign-drawing .vertical');
-    if(sign){
-      const r=sign.getBoundingClientRect();
-      rotated[i]=[(r.left-frame.left)*unit,(r.top-frame.top)*unit,(r.right-frame.left)*unit,(r.bottom-frame.top)*unit];
+    const labels=page.querySelectorAll('.sign-drawing .vertical, .fish-stamp .stamp-face > span');
+    if (labels.length) {
+      rotated[i]=Array.from(labels, label=>{
+        const r=label.getBoundingClientRect();
+        return [(r.left-frame.left)*unit,(r.top-frame.top)*unit,(r.right-frame.left)*unit,(r.bottom-frame.top)*unit];
+      });
     }
     for (const cell of page.querySelectorAll('td,.lex-definition,.lex-script,.speech')) {
       if (cell.scrollWidth > cell.clientWidth+2) overflow.push(cell.textContent.slice(0,70));
@@ -260,9 +262,10 @@ def export_pdf(course, work, reader, target):
             if page.rect != pymupdf.Rect(0, 0, 432, 720):
                 raise ValueError(f'Unexpected size on page {n+1}')
             if n:
-                sign = pymupdf.Rect(layout['rotated'].get(str(n), (0, 0, 0, 0)))
+                label_boxes = [pymupdf.Rect(box) + (-3, -3, 3, 3)
+                               for box in layout['rotated'].get(str(n), [])]
                 for span in page.get_texttrace():
-                    if abs(span['dir'][1]) > .0001 and not (sign + (-3, -3, 3, 3)).contains(pymupdf.Rect(span['bbox'])):
+                    if abs(span['dir'][1]) > .0001 and not any(box.contains(span['bbox']) for box in label_boxes):
                         raise ValueError(f'Tilted typesetting on page {n+1}')
             if page.get_pixmap(colorspace=pymupdf.csGRAY).samples != original[n].get_pixmap(colorspace=pymupdf.csGRAY).samples:
                 raise ValueError(f'Unicode binding changed the ink on page {n+1}')

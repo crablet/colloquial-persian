@@ -22,7 +22,7 @@ Use the PDF for reading or printing, or the fixed-layout EPUB in an ebook reader
 
 Each ebook has 489 pages and follows the page sequence of *Colloquial Persian: The Complete Course for Beginners*. You can search and copy the Persian and its romanization. Page references in the contents and index take you straight to the relevant passage.
 
-The Chinese edition draws on the existing translation. The English text was assembled from the third-edition scan and earlier transcriptions. The editorial notes document eight readings, including differences between exercises and their answers. The cartoons and teaching diagrams were redrawn. The cover background and five photographic scenes were generated from the original compositions. The photo credits identify the original photographers. [Editorial notes (Chinese)](books/zh/editorial-notes.json) · [Page-by-page records (Chinese)](books/zh/page-reviews.json)
+The Chinese edition draws on the existing translation. The English text was assembled from the third-edition scan and earlier transcriptions. The editorial notes document eight readings, including differences between exercises and their answers. The English edition uses the third-edition plates for the street map (page 136), weather map (page 214), and currency (page 226). The cartoons and remaining diagrams were redrawn. The cover background and five photographic scenes were generated from the original compositions. The photo credits identify the original photographers. [Editorial notes (Chinese)](books/zh/editorial-notes.json) · [Page-by-page records (Chinese)](books/zh/page-reviews.json)
 
 ## Help improve the book
 
